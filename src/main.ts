@@ -1,5 +1,5 @@
 import { Injectable, Mod, terra } from '@project-selene/api';
-import { FileWatcher, Game, System, g_player } from '@project-selene/api/terra';
+import { Game, g_player } from '@project-selene/api/terra';
 
 class Jetpack extends Injectable(Game) {
     update() {
@@ -12,5 +12,5 @@ class Jetpack extends Injectable(Game) {
 
 export default function main(mod: Mod) {
     mod.inject(Jetpack);
-    
+
 }
